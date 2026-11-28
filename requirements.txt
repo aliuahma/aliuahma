@@ -1,0 +1,4 @@
+# tex_to_html needs Python 3.10+.
+# System packages, not installable from here: latexml, and a TeX distribution
+# (pdflatex + bibtex) when the paper has no prebuilt .bbl.
+Pillow>=10.4.0
