@@ -253,11 +253,27 @@ h2 + .italic {
     margin-top: 0.85rem;
 }
 
-.content-header + .italic + img {
-    display: block;
+.content-header + .italic + .portrait {
     width: 50%;
-    height: auto;
     margin: 0.4rem 0 0.2rem;
+}
+
+.portrait {
+    margin: 0;
+}
+
+.portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.portrait figcaption {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.3;
 }
 
 .with-space {
